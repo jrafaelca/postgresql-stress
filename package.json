@@ -1,0 +1,22 @@
+{
+  "name": "postgresql-stress",
+  "version": "1.0.0",
+  "description": "PostgreSQL stress test tool for connection pool benchmarking.",
+  "license": "ISC",
+  "author": "Jose Carrizales",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "keywords": [
+    "postgresql",
+    "stress",
+    "benchmark",
+    "pgbouncer",
+    "pool"
+  ],
+  "dependencies": {
+    "pg": "^8.11.3"
+  }
+}

@@ -1,0 +1,39 @@
+# Node.js dependencies and build output
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
+logs/
+
+# Environment files
+.env
+.env.*.local
+
+# Docker files and volumes
+**/docker/*.sock
+**/docker/pgsql/*.sql
+volumes/
+
+# Coverage and test output
+coverage/
+.nyc_output/
+*.lcov
+
+# IDE/editor files
+.vscode/
+.idea/
+.DS_Store
+
+# Miscellaneous
+*.pid
+*.seed
+*.tgz
+.cache/
+.parcel-cache/
+
+# System files
+pids/
+
+# Remove legacy and unused entries
