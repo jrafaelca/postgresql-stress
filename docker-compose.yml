@@ -18,6 +18,23 @@ services:
       retries: 3
       timeout: 5s
 
+  pgbouncer:
+    image: pgbouncer/pgbouncer:latest
+    platform: linux/amd64
+    ports:
+      - '${PGBOUNCER_PORT:-6432}:6432'
+    environment:
+      DATABASES_HOST: '${DB_HOST:-localhost}'
+      DATABASES_PORT: '${DB_PORT:-5432}'
+      DATABASES_DBNAME: '${DB_DATABASE:-stress}'
+      DATABASES_USER: '${DB_USERNAME:-postgres}'
+      DATABASES_PASSWORD: '${DB_PASSWORD:-secret}'
+      PGBOUNCER_LISTEN_PORT: '${PGBOUNCER_PORT:-6432}'
+    depends_on:
+      - pgsql
+    networks:
+      - stress
+
 networks:
   stress:
     driver: bridge

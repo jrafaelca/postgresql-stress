@@ -5,9 +5,10 @@
   "license": "ISC",
   "author": "Jose Carrizales",
   "type": "module",
-  "main": "src/main.js",
+  "main": "src/postgres.js",
   "scripts": {
-    "start": "node src/main.js"
+    "postgres": "node src/postgres.js",
+    "pgbouncer": "node src/pgbouncer.js"
   },
   "keywords": [
     "postgresql",
